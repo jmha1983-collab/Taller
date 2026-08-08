@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Pro",
+  "description": "Control de inventario de herramientas de taller mecánico y préstamos a empleados con estado de disponibilidad en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
